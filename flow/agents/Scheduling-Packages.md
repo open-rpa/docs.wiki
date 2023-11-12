@@ -2,7 +2,7 @@
 
 When editing an agent in OpenIAP Flow, you'll find the "Add schedule" section at the bottom of the agent's configuration page.
 
-![Add Schedule](https://github.com/open-rpa/docs/assets/4155937/5f7603b7-7917-494c-a9e3-bfdc15fd78d5)
+![Add Schedule](Add-Schedule.png)
 
 ### Types of Packages
 
@@ -32,7 +32,7 @@ This flexibility allows for precise control over when and how packages run on yo
 
 For cron-scheduled packages, there are additional options to consider:
 
-![Ad hoc Package Settings](https://github.com/open-rpa/docs/assets/4155937/72d3a84c-48b2-47b5-8ca9-7b3476a4c354)
+![Ad hoc Package Settings](Ad-hoc-Package-Settings.png)
 
 - **terminateIfRunning**: When it's time for a scheduled package to run, this option will terminate any instances of the package that are already running.
 - **allowConcurrentRuns**: If enabled, a new instance of the package will start even if another instance is already running.
