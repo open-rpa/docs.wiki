@@ -9,6 +9,7 @@
 - [Manage an Agents](flow/agents/Manage-an-Agents)
 - [Scheduling Packages](flow/agents/Scheduling-Packages)
 
-## OpenRPA
-- [Page 3](link_to_page_3)
-- [Page 4](link_to_page_4)
+## OpenIAP Workitems
+- [What Is Workitems](flow/workitems/What-Is-Workitems)
+- [Controlling Process Flow](flow/workitems/Process-Flow)
+- [Creating a Workitem Queue](flow/workitems/Creating-a-Workitem-Queue)
