@@ -1,19 +1,18 @@
-## Enable multi tenancy
+## Enable Multi-Tenancy
 
-To enable create users and role, and to allow purchasing ekstra services you will be required to [Enable multi tenancy]
-(https://app.openiap.io/#/Customer).
-Simply click the [Enable multi tenancy](https://app.openiap.io/#/Customer) link in the top right corner.
+To create users and roles, and to allow the purchase of extra services, you will need to **Enable multi-tenancy**. Simply click the [Enable multi tenancy](https://app.openiap.io/#/Customer) link located in the top right corner of the page.
 
-![image](https://github.com/open-rpa/docs/assets/4155937/0f8c1452-ce11-46c4-9b8e-4358c969d446)
+![Enable Multi Tenancy](https://github.com/open-rpa/docs/assets/4155937/0f8c1452-ce11-46c4-9b8e-4358c969d446)
 
-This will create a customer object, that is then used to isolate all data for those users and services in a single tenant.
-You will be prompted the confirm the company name.
+This action creates a customer object, which is used to isolate all data for those users and services within a single tenant. You will then be prompted to confirm the company name.
 
-![Confirm company name](https://github.com/open-rpa/docs/assets/4155937/3ba8e365-9828-4122-b9fa-de50ba60866c)
+![Confirm Company Name](https://github.com/open-rpa/docs/assets/4155937/3ba8e365-9828-4122-b9fa-de50ba60866c)
 
-If the page does not refresh after a few seconds, please reload the page yourself by pressing F5.
-You will now be presented with a page were you can purchase additional services.
+> **Note:** 
+> If the page doesn't refresh automatically after a few seconds, you can manually reload it by pressing F5.
 
-![Customer page](https://github.com/open-rpa/docs/assets/4155937/fb496dcd-6db1-4654-83b4-6576b6601965)
+After refreshing, you will see a page where you can purchase additional services.
 
-In the main manu you will now also have more options, for instance you can add more users by clicking [Users](https://app.openiap.io/#/Users)
+![Customer Page](https://github.com/open-rpa/docs/assets/4155937/fb496dcd-6db1-4654-83b4-6576b6601965)
+
+With multi-tenancy enabled, the main menu will now offer more options. For example, you can add more users by clicking on [Users](https://app.openiap.io/#/Users).
